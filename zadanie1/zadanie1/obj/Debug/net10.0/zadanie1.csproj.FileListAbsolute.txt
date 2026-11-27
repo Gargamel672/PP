@@ -1,0 +1,16 @@
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.exe
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.deps.json
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.runtimeconfig.json
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.runtimeconfig.dev.json
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.dll
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\bin\Debug\net10.0\zadanie1.pdb
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.AssemblyInfoInputs.cache
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.AssemblyInfo.cs
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.csproj.CoreCompileInputs.cache
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.dll
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\refint\zadanie1.dll
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.pdb
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.genruntimeconfig.cache
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\ref\zadanie1.dll
+C:\Users\lazar\OneDrive\Desktop\Практика\zadanie1\zadanie1\obj\Debug\net10.0\zadanie1.csproj.Up2Date
